@@ -6,6 +6,6 @@ A repository of information, including a blog, about various armed groups, armed
 **Timelines** of actions of armed groups and armed conflicts
 **Unique Style** reminiscent of a CRT computer in the 1990s.
 **News and Analysis Blog:** Articles examining modern history and current events.
-##Built with
+## Built with
 * HTML5 and CSS3
 * Hosted via Github Pages
